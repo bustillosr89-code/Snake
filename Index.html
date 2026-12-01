@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <title>Juego de la Serpiente</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="js/java.js" defer></script>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="game-details">
+      <span class="score">Puntaje: 0</span>
+      <span class="high-score">Récord: 0</span>
+    </div>
+    <div class="top-bar">
+      <div class="mobile-header">
+        <span class="menu-title">Opciones</span>
+        <button id="menuBtn" class="menu-btn" aria-label="Abrir menú">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+      <div class="menu-items" id="menuItems">
+        <div class="level-selector">
+          <span>Nivel:</span>
+          <button data-speed="250">Fácil</button>
+          <button data-speed="150">Medio</button>
+          <button data-speed="80">Difícil</button>
+        </div>
+        <div class="game-actions">
+          <button id="themeBtn" title="Cambiar tema"><i class="fa-solid fa-moon"></i></button>
+          <button id="resetBtn">Reiniciar</button>
+          <button id="pauseBtn">Pausar</button>
+        </div>
+      </div>
+    </div>
+    <div class="play-board"></div>
+    <div class="controls">
+      <i data-key="ArrowLeft" class="fa-solid fa-arrow-left-long"></i>
+      <i data-key="ArrowUp" class="fa-solid fa-arrow-up-long"></i>
+      <i data-key="ArrowRight" class="fa-solid fa-arrow-right-long"></i>
+      <i data-key="ArrowDown" class="fa-solid fa-arrow-down-long"></i>
+    </div>
+    <div class="key-panel">
+      <div class="key-item">
+        <div class="key-box food-green"></div>
+        <span>Verde - Comida</span>
+      </div>
+      <div class="key-item">
+        <div class="key-box food-poison"></div>
+        <span>Morado - Veneno</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
